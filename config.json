@@ -1,7 +1,7 @@
 {
   "detector": "venue_date",
   "movie": "Avengers: Doomsday",
-  "requested_date": "20261219",
+  "requested_date": "20261217",
   "venue_code": "KGNR",
   "venue_label": "Karpagam Grandplex: Sundarapuram",
   "url_template": "https://in.bookmyshow.com/movies/coimbatore/avengers-doomsday/buytickets/ET00526287/{date}",
