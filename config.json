@@ -1,9 +1,9 @@
 {
   "detector": "venue_date",
-  "movie": "Avengers: Doomsday",
-  "requested_date": "20261217",
+  "movie": "Makkal Kaavalan",
+  "requested_date": "20261206",
   "venue_code": "KGNR",
   "venue_label": "Karpagam Grandplex: Sundarapuram",
-  "url_template": "https://in.bookmyshow.com/movies/coimbatore/avengers-doomsday/buytickets/ET00526287/{date}",
+  "url_template": "https://in.bookmyshow.com/movies/coimbatore/makkal-kaavalan/buytickets/ET00519986/{date}",
   "min_references": 10
 }
